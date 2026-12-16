@@ -19,7 +19,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut Verletzte',de,Impacts,#a89216,#87830f,1,0.0008747083198412
 'Sturmflut Fährausfälle',de,Impacts,#a89216,#a89216,1,0.0008655454463903
 'Sturmflut Tote',de,Impacts,#a89216,#87830f,1,0.0008199890189937
-'Sturmflut Deiche',de,Mitigation,#9e3215,#802d16,1,0.0007435848938983
+'Sturmflut Deiche',de,Mitigation,#9e3215,#802d16,1,0.000782062159813555
 'Sturmflut Sturmschäden',de,Impacts,#a89216,#a89216,1,0.0007082403341134
 'Sturmflut Sand',de,Impacts,#a89216,#a89216,1,0.0004175934733588
 'Sturmflut Zerstörung',de,Impacts,#a89216,#a89216,1,0.000329025507999
