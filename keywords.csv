@@ -1,12 +1,11 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut',de,Hazard,#4287f5,#638ed4,1,0.1174966322844938
-'Sturmflut Nordsee',de,Hazard,#4287f5,#638ed4,1,0.00776562431059194
+'Sturmflut Nordsee',de,Hazard,#4287f5,#638ed4,1,0.0077656243105919
 'Sturmflut Schäden',de,Impacts,#a89216,#87830f,1,0.0072250783519472
 'Sturmflut Klimawandel',de,Causes,#679e2c,#477515,1,0.0051196044247367
 'Sturmflut Folgen',de,Impacts,#a89216,#a89216,1,0.0020860437407166
 'Sturmflut Ostsee',de,Hazard,#4287f5,#638ed4,1,0.0012386204946891
 'Sturmflut Wellen',de,Impacts,#a89216,#a89216,1,0.0012176592923187
-'Sturmflut Tief',de,Causes,#679e2c,#7db344,1,0.0011417494032281
 'Sturmflut Pegel',de,Hazard,#4287f5,#3b4a63,1,0.0010898366478567
 'Sturmflut Überflutung',de,Impacts,#a89216,#a89216,1,0.0010628045513467
 'Sturmflut Sturmtief',de,Causes,#679e2c,#7db344,1,0.0010502458643339
@@ -15,6 +14,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut Starkregen',de,Causes,#679e2c,#477515,1,0.0010308377763303
 'Sturmflut Warnung',de,Mitigation,#9e3215,#802d16,1,0.0010189440469918
 'Sturmflut Rettungskräfte',de,Mitigation,#9e3215,#9e3215,1,0.0009712716946437
+'Sturmflut Tief',de,Causes,#679e2c,#7db344,1,0.000970486992743885
 'Sturmflut Küstenschutz',de,Mitigation,#9e3215,#b55035,1,0.0008857364396772
 'Sturmflut Verletzte',de,Impacts,#a89216,#87830f,1,0.0008747083198412
 'Sturmflut Fährausfälle',de,Impacts,#a89216,#a89216,1,0.0008655454463903
