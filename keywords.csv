@@ -13,11 +13,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut Hochwasser',de,Impacts,#a89216,#a89216,1,0.0010441471613919
 'Sturmflut Starkregen',de,Causes,#679e2c,#477515,1,0.0010308377763303
 'Sturmflut Warnung',de,Mitigation,#9e3215,#802d16,1,0.0010189440469918
-'Sturmflut Rettungskräfte',de,Mitigation,#9e3215,#9e3215,1,0.0009712716946437
 'Sturmflut Tief',de,Causes,#679e2c,#7db344,1,0.0009704869927438
 'Sturmflut Küstenschutz',de,Mitigation,#9e3215,#b55035,1,0.0008857364396772
 'Sturmflut Verletzte',de,Impacts,#a89216,#87830f,1,0.0008747083198412
 'Sturmflut Fährausfälle',de,Impacts,#a89216,#a89216,1,0.0008655454463903
+'Sturmflut Rettungskräfte',de,Mitigation,#9e3215,#9e3215,1,0.000825580940447145
 'Sturmflut Tote',de,Impacts,#a89216,#87830f,1,0.0008199890189937
 'Sturmflut Deiche',de,Mitigation,#9e3215,#802d16,1,0.0007820621598135
 'Sturmflut Sturmschäden',de,Impacts,#a89216,#a89216,1,0.0007082403341134
