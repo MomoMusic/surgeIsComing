@@ -9,11 +9,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut Pegel',de,Hazard,#4287f5,#3b4a63,1,0.0010898366478567
 'Sturmflut Überflutung',de,Impacts,#a89216,#a89216,1,0.0010628045513467
 'Sturmflut Sturmtief',de,Causes,#679e2c,#7db344,1,0.0010502458643339
-'Sturmflut Sturmböen',de,Causes,#679e2c,#61b00c,1,0.0010465201955508
 'Sturmflut Hochwasser',de,Impacts,#a89216,#a89216,1,0.0010441471613919
 'Sturmflut Starkregen',de,Causes,#679e2c,#477515,1,0.0010308377763303
 'Sturmflut Warnung',de,Mitigation,#9e3215,#802d16,1,0.0010189440469918
 'Sturmflut Tief',de,Causes,#679e2c,#7db344,1,0.0009704869927438
+'Sturmflut Sturmböen',de,Causes,#679e2c,#61b00c,1,0.00088954216621818
 'Sturmflut Küstenschutz',de,Mitigation,#9e3215,#b55035,1,0.0008857364396772
 'Sturmflut Verletzte',de,Impacts,#a89216,#87830f,1,0.0008747083198412
 'Sturmflut Fährausfälle',de,Impacts,#a89216,#a89216,1,0.0008655454463903
