@@ -19,8 +19,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sturmflut Rettungskräfte',de,Mitigation,#9e3215,#9e3215,1,0.0008255809404471
 'Sturmflut Tote',de,Impacts,#a89216,#87830f,1,0.0008199890189937
 'Sturmflut Deiche',de,Mitigation,#9e3215,#802d16,1,0.0007820621598135
-'Sturmflut Sturmböen',de,Causes,#679e2c,#61b00c,1,0.000756110841285385
-'Sturmflut Sturmschäden',de,Impacts,#a89216,#a89216,1,0.0006020042839963
+'Sturmflut Sturmböen',de,Causes,#679e2c,#61b00c,1,0.0007561108412853
+'Sturmflut Sturmschäden',de,Impacts,#a89216,#a89216,1,0.000511703641396855
 'Sturmflut Sand',de,Impacts,#a89216,#a89216,1,0.0003549544523549
 'Sturmflut Zerstörung',de,Impacts,#a89216,#a89216,1,0.000329025507999
 'Sturmflut Hurrikan',de,Causes,#679e2c,#679e2c,1,0.000282979623513
